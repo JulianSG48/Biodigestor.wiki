@@ -13,15 +13,19 @@ La propuesta está fundamentada en la construcción de un sistema electrónico e
 
 Palabras clave:
 
-Biodigestor
-Residuos
-Biogás
-Monitoreo
-Sistema
-Sensores
-Temperatura
-Presión
-Bacterias
+* Biodigestor
+* Residuos
+* Biogás
+* Monitoreo
+* Sistema
+* Sensores
+* Temperatura
+* Presión
+* Bacterias
+* Problemática
+
+![image](https://github.com/user-attachments/assets/46384fdb-9eec-44c0-a820-be9e947f9f55)
+
 
 
 
